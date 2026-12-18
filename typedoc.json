@@ -1,4 +1,5 @@
 {
+  "externalSymbolLinkMappings": {},
   "entryPoints": [
     "packages/*"
   ],
@@ -8,16 +9,13 @@
   "readme": "README.md",
   "hostedBaseUrl": "https://grafctory.github.io/talk/",
   "useFirstParagraphOfCommentAsSummary": true,
+  "highlightLanguages": [
+    "shell",
+    "typescript"
+  ],
   "favicon": "https://www.metreeca.com/200.svg",
   "sourceLinkExternal": true,
   "markdownLinkExternal": true,
-  "externalSymbolLinkMappings": {
-    "global": {
-      "Error": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error",
-      "RangeError": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RangeError",
-      "TypeError": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypeError"
-    }
-  },
   "navigationLinks": {
     "GitHub": "https://github.com/grafctory/talk"
   },
@@ -27,10 +25,6 @@
   "headings": {
     "readme": false
   },
-  "highlightLanguages": [
-    "shell",
-    "typescript"
-  ],
   "packageOptions": {
     "tsconfig": "./tsconfig.build.json",
     "includeVersion": true,
